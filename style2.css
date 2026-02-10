@@ -1,0 +1,103 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+/* Page background */
+body {
+  height: 100vh;
+  background-color: #ffd6e8; /* soft pink */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Main content box */
+.container {
+  background: #fff0f6;
+  padding: 40px;
+  border-radius: 50px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Button group - centers YES and NO side by side */
+.btn2nd {
+  margin-top: 20px;
+  display: flex; /* Makes the container a flex container */
+  gap: 15px; /* Adds space between the buttons */
+  justify-content: center; /* Centers the buttons horizontally within the container */
+}
+
+#yes2 {
+  background-color: #ff4d88;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+#no2 {
+  background-color: #ff4d88;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  position: relative;
+  transition: left 0.25s ease, top 0.15s ease;
+}
+
+/* Hover effect for buttons */
+#yes2:hover {
+  background-color: #e6005c;
+}
+
+#no2:hover {
+  background-color: #e6005c;
+}
+
+/* Text styling */
+h1 {
+  color: #ff4d88;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #cc3366;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+/* HEARTS */
+.heart {
+  position: fixed;
+  font-size: 40px;
+}
+
+/* Heart corners */
+.top-left {
+  top: 15px;
+  left: 15px;
+}
+
+.top-right {
+  top: 15px;
+  right: 15px;
+}
+
+.bottom-left {
+  bottom: 15px;
+  left: 15px;
+}
+
+.bottom-right {
+  bottom: 15px;
+  right: 15px;
+}
